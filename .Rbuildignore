@@ -3,6 +3,5 @@
 ^LICENSE\.md$
 ^data-raw$
 ^\.github$
-^fixtures$
 ^docs$
 ^DESIGN_RULES\.md$

@@ -2,17 +2,13 @@
 # Rscript tests/ledger-conformance.R
 library(fbsamplR)
 
-# The shared JS/R fixture lives at the top level of the source repository and is
-# excluded from the built package, so this script is a no-op under R CMD check.
-fixture_candidates <- c(
-  file.path("fixtures", "sample-ledger-conformance-v0.1.json"),
-  file.path("..", "fixtures", "sample-ledger-conformance-v0.1.json")
-)
-fixture_path <- fixture_candidates[file.exists(fixture_candidates)][1]
-if (is.na(fixture_path)) {
-  cat("SampleLedger JS/R shared fixture not available here; skipping.\n")
-  q(save = "no", status = 0L)
+# The shared JS/R fixture ships with the package (inst/extdata) so this script
+# runs under R CMD check as well as from a source checkout.
+fixture_path <- system.file("extdata", "sample-ledger-conformance-v0.1.json", package = "fbsamplR")
+if (!nzchar(fixture_path)) {
+  fixture_path <- file.path("inst", "extdata", "sample-ledger-conformance-v0.1.json")
 }
+stopifnot(file.exists(fixture_path))
 
 fixture <- jsonlite::fromJSON(fixture_path, simplifyVector = FALSE)
 design <- import_design(fixture$design)

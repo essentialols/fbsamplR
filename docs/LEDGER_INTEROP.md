@@ -31,7 +31,7 @@ Only current accepted respondents count. Provider `complete` statuses are not ac
 
 ## Cross-language fixtures and tests
 
-Both repositories contain the **same** `fixtures/sample-ledger-conformance-v0.1.json`. It includes:
+Both repositories contain the **same** `sample-ledger-conformance-v0.1.json` (`inst/extdata/` here, `fixtures/` in Sampling Planner). It includes:
 - accepted, rejected and provisional records;
 - an accepted record with explicitly missing race;
 - observed categories outside the saved target labels;
