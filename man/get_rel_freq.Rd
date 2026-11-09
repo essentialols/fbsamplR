@@ -24,7 +24,5 @@ row's population value is divided by the total to produce the share of the
 sample that cell should represent.
 }
 \examples{
-\dontrun{
 get_rel_freq(us_quota, location = state, freq_raw = population)
-}
 }

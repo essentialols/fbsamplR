@@ -14,9 +14,7 @@
 #' @export
 #'
 #' @examples
-#' \dontrun{
 #' get_rel_freq(us_quota, location = state, freq_raw = population)
-#' }
 get_rel_freq <- function(quota, location = name, freq_raw = value) {
   freq_raw <- rlang::ensym(freq_raw)
   quota_rel_freq <- quota %>%

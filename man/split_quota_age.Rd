@@ -22,7 +22,5 @@ Takes a quota data frame and splits the age group labels (e.g., \code{"18-24"},
 \code{"65+"}) into numeric \code{lower} and \code{upper} bound columns.
 }
 \examples{
-\dontrun{
 split_quota_age(us_quota, age_group)
-}
 }

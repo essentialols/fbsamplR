@@ -11,6 +11,8 @@ Description: An R package that integrates the Facebook Marketing API and the
     to manage Facebook ad campaigns and ad sets, create and manage Qualtrics
     surveys, compute quota-based sampling targets from census data, and
     conditionally activate or pause ads based on real-time survey responses.
+URL: https://github.com/essentialols/fbsamplR
+BugReports: https://github.com/essentialols/fbsamplR/issues
 License: MIT + file LICENSE
 Encoding: UTF-8
 LazyData: true
@@ -21,9 +23,12 @@ Imports:
     dplyr,
     httr,
     jsonlite,
-    qualtRics,
+    magrittr,
     rlang,
     stringr,
     tibble,
-    tidyr
+    tidyr,
+    utils
+Suggests:
+    qualtRics
 Config/roxygen2/version: 8.1.0

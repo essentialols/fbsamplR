@@ -13,21 +13,20 @@
 #' @export
 #'
 #' @examples
-#' \dontrun{
 #' split_quota_age(us_quota, age_group)
-#' }
 split_quota_age <- function(quota, age_variable = age) {
   age_variable <- rlang::enquo(age_variable)
   new_quota <- quota %>%
     dplyr::ungroup() %>%
     dplyr::distinct(!!age_variable) %>%
-    dplyr::mutate(age_bounds = strsplit(as.character(!!age_variable), "\\-|\\+")) %>%
-    tidyr::unnest_wider(age_bounds) %>%
-    suppressMessages() %>%
-    dplyr::rename(age_bracket = !!age_variable, "lower" = ...1, "upper" = ...2) %>%
-    dplyr::mutate(
-      lower = as.numeric(lower),
-      upper = as.numeric(stringr::str_replace_na(upper, Inf))
-    )
-  return(new_quota)
+    dplyr::rename(age_bracket = !!age_variable)
+
+  parts <- strsplit(as.character(new_quota$age_bracket), "\\-|\\+")
+  new_quota$lower <- vapply(parts, function(p) suppressWarnings(as.numeric(p[1])), numeric(1))
+  new_quota$upper <- vapply(
+    parts,
+    function(p) if (length(p) >= 2L) suppressWarnings(as.numeric(p[2])) else Inf,
+    numeric(1)
+  )
+  new_quota
 }
