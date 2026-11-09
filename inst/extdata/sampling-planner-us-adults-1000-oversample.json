@@ -1,0 +1,431 @@
+{
+  "schema_version": "0.2",
+  "project_id": "sp_example_us_adults_1000_oversample",
+  "project_name": "US Sample Plan",
+  "eligibility": {
+    "description": "US adults 18+",
+    "criteria": [],
+    "source": "benchmark_population",
+    "benchmark_relation": "same_as_benchmark"
+  },
+  "population": {
+    "role": "benchmark_population",
+    "country": "US",
+    "description": "US adults 18+",
+    "universe": "US population age 18+",
+    "geography": "national",
+    "data_origin": "builtin_verified"
+  },
+  "field_composition": {
+    "mode": "population_targets_plus_deliberate_oversamples",
+    "population_target_variables": [
+      "age",
+      "sex",
+      "education",
+      "region",
+      "race",
+      "ethnicity"
+    ],
+    "deliberate_field_targets": [
+      {
+        "variable": "race",
+        "category": "Asian alone",
+        "population_target_n": 65,
+        "field_target_n": 97,
+        "oversample_n": 32
+      }
+    ]
+  },
+  "sample": {
+    "n": 1000,
+    "basis": {
+      "type": "user_supplied_n"
+    }
+  },
+  "study_goal": {
+    "type": "descriptive"
+  },
+  "targets": [
+    {
+      "variable": "age",
+      "measurement": "age",
+      "source_dataset_id": "us_official_adult_benchmarks_v2",
+      "source_ids": [
+        "acs2024_b01001"
+      ],
+      "reference_date": "2024",
+      "universe": "US population age 18+",
+      "notes": [],
+      "categories": [
+        {
+          "label": "18-24",
+          "population": 31270959,
+          "target": 117,
+          "share": 0.11704005766443311
+        },
+        {
+          "label": "25-34",
+          "population": 46198405,
+          "target": 173,
+          "share": 0.1729100788116167
+        },
+        {
+          "label": "35-44",
+          "population": 45956885,
+          "target": 172,
+          "share": 0.17200612461158357
+        },
+        {
+          "label": "45-54",
+          "population": 40822885,
+          "target": 153,
+          "share": 0.152790735149137
+        },
+        {
+          "label": "55-64",
+          "population": 41687261,
+          "target": 156,
+          "share": 0.1560258971051151
+        },
+        {
+          "label": "65+",
+          "population": 61245283,
+          "target": 229,
+          "share": 0.2292271066581145
+        }
+      ]
+    },
+    {
+      "variable": "sex",
+      "measurement": "sex",
+      "source_dataset_id": "us_official_adult_benchmarks_v2",
+      "source_ids": [
+        "acs2024_b01001"
+      ],
+      "reference_date": "2024",
+      "universe": "US population age 18+",
+      "notes": [],
+      "categories": [
+        {
+          "label": "Male",
+          "population": 130938715,
+          "target": 490,
+          "share": 0.49007370557797003
+        },
+        {
+          "label": "Female",
+          "population": 136242963,
+          "target": 510,
+          "share": 0.50992629442203
+        }
+      ]
+    },
+    {
+      "variable": "education",
+      "measurement": "educational attainment",
+      "source_dataset_id": "us_official_adult_benchmarks_v2",
+      "source_ids": [
+        "acs2024_s1501"
+      ],
+      "reference_date": "2024",
+      "universe": "US population age 18+",
+      "notes": [
+        "Harmonized from S1501's 18-24 and 25+ sections to create a common 18+ margin."
+      ],
+      "categories": [
+        {
+          "label": "Less than high school",
+          "population": 27409537,
+          "target": 103,
+          "share": 0.10258763701603821
+        },
+        {
+          "label": "High school graduate",
+          "population": 72366679,
+          "target": 271,
+          "share": 0.2708519519066723
+        },
+        {
+          "label": "Some college or associate degree",
+          "population": 76185803,
+          "target": 285,
+          "share": 0.2851460608013698
+        },
+        {
+          "label": "Bachelor's degree or higher",
+          "population": 91219659,
+          "target": 341,
+          "share": 0.34141435027591976
+        }
+      ]
+    },
+    {
+      "variable": "region",
+      "measurement": "Census region",
+      "source_dataset_id": "us_official_adult_benchmarks_v2",
+      "source_ids": [
+        "acs2024_b01001"
+      ],
+      "reference_date": "2024",
+      "universe": "US population age 18+",
+      "notes": [],
+      "categories": [
+        {
+          "label": "Northeast",
+          "population": 46301439,
+          "target": 173,
+          "share": 0.17329571154201673
+        },
+        {
+          "label": "Midwest",
+          "population": 54472766,
+          "target": 204,
+          "share": 0.2038791222802336
+        },
+        {
+          "label": "South",
+          "population": 103427231,
+          "target": 387,
+          "share": 0.38710450422427545
+        },
+        {
+          "label": "West",
+          "population": 62980242,
+          "target": 236,
+          "share": 0.23572066195347421
+        }
+      ]
+    },
+    {
+      "variable": "race",
+      "measurement": "race alone",
+      "source_dataset_id": "us_official_adult_benchmarks_v2",
+      "source_ids": [
+        "acs2024_race_age"
+      ],
+      "reference_date": "2024",
+      "universe": "US population age 18+",
+      "notes": [
+        "These are race-alone categories plus Two or more races. Hispanic/Latino ethnicity is a separate margin."
+      ],
+      "categories": [
+        {
+          "label": "White alone",
+          "population": 165848053,
+          "target": 621,
+          "share": 0.6207313848818631
+        },
+        {
+          "label": "Black or African American alone",
+          "population": 31545781,
+          "target": 118,
+          "share": 0.11806865364473083
+        },
+        {
+          "label": "American Indian and Alaska Native alone",
+          "population": 2594384,
+          "target": 10,
+          "share": 0.009710186789080649
+        },
+        {
+          "label": "Asian alone",
+          "population": 17447278,
+          "target": 65,
+          "share": 0.06530117682695293
+        },
+        {
+          "label": "Native Hawaiian and Other Pacific Islander alone",
+          "population": 492988,
+          "target": 2,
+          "share": 0.0018451414920749168
+        },
+        {
+          "label": "Some other race alone",
+          "population": 18615145,
+          "target": 70,
+          "share": 0.06967223628260917
+        },
+        {
+          "label": "Two or more races",
+          "population": 30638049,
+          "target": 114,
+          "share": 0.11467122008268846
+        }
+      ]
+    },
+    {
+      "variable": "ethnicity",
+      "measurement": "Hispanic or Latino ethnicity",
+      "source_dataset_id": "us_official_adult_benchmarks_v2",
+      "source_ids": [
+        "acs2024_hispanic_age"
+      ],
+      "reference_date": "2024",
+      "universe": "US population age 18+",
+      "notes": [],
+      "categories": [
+        {
+          "label": "Hispanic or Latino",
+          "population": 48423882,
+          "target": 181,
+          "share": 0.18123953095316664
+        },
+        {
+          "label": "Not Hispanic or Latino",
+          "population": 218757796,
+          "target": 819,
+          "share": 0.8187604690468334
+        }
+      ]
+    }
+  ],
+  "small_cell_guidance": {
+    "has_small_cells": true,
+    "threshold_n": 30,
+    "method": "worst_case_proportion_srs_reference",
+    "confidence_level": 0.95,
+    "caveat": "These are rough within-subgroup simple-random-sample references, not guarantees for quota or nonprobability samples.",
+    "reference_options": [
+      {
+        "rough_maximum_moe_95_percentage_points": 15,
+        "reference_subgroup_n": 43
+      },
+      {
+        "rough_maximum_moe_95_percentage_points": 10,
+        "reference_subgroup_n": 97
+      }
+    ],
+    "categories": [
+      {
+        "variable": "race",
+        "category": "Native Hawaiian and Other Pacific Islander alone",
+        "population_target_n": 2,
+        "population_share": 0.0018451414920749168,
+        "reference_options": [
+          {
+            "rough_maximum_moe_95_percentage_points": 15,
+            "reference_subgroup_n": 43,
+            "recommended_field_target_n": 43,
+            "recommended_oversample_n": 41
+          },
+          {
+            "rough_maximum_moe_95_percentage_points": 10,
+            "reference_subgroup_n": 97,
+            "recommended_field_target_n": 97,
+            "recommended_oversample_n": 95
+          }
+        ]
+      },
+      {
+        "variable": "race",
+        "category": "American Indian and Alaska Native alone",
+        "population_target_n": 10,
+        "population_share": 0.009710186789080649,
+        "reference_options": [
+          {
+            "rough_maximum_moe_95_percentage_points": 15,
+            "reference_subgroup_n": 43,
+            "recommended_field_target_n": 43,
+            "recommended_oversample_n": 33
+          },
+          {
+            "rough_maximum_moe_95_percentage_points": 10,
+            "reference_subgroup_n": 97,
+            "recommended_field_target_n": 97,
+            "recommended_oversample_n": 87
+          }
+        ]
+      }
+    ]
+  },
+  "field_targets": [
+    {
+      "variable": "race",
+      "category": "Asian alone",
+      "population_target_n": 65,
+      "population_share": 0.06530117682695293,
+      "field_target_n": 97,
+      "oversample_n": 32,
+      "basis": {
+        "type": "subgroup_precision_reference",
+        "rough_maximum_moe_95_percentage_points": 10,
+        "confidence_level": 0.95,
+        "method": "worst_case_proportion_srs_reference",
+        "assumptions": "Worst-case proportion near 50%, simple independent observations, normal approximation."
+      },
+      "weighting_note": "This field target intentionally oversamples the subgroup relative to its population share. Population-level estimates may need weighting or calibration."
+    }
+  ],
+  "sample_size_commentary": {
+    "n": 1000,
+    "descriptive_reference": {
+      "rough_maximum_moe_95_percentage_points": 3.1,
+      "message": "With n=1000, the rough maximum 95% margin of error is about ±3.1 percentage points under simple random sampling. Treat this as a reference, not a guarantee for quota or nonprobability samples."
+    }
+  },
+  "warnings": [
+    {
+      "code": "SMALL_QUOTA_CATEGORY",
+      "severity": "warning",
+      "message": "Some population-matching targets are very small (smallest: 2 for race: Native Hawaiian and Other Pacific Islander alone). Keep the population quota as the benchmark. If you need to analyze a small group separately, consider oversampling it; rough within-subgroup references are n=43 for about ±15 points or n=97 for about ±10 points at 95% confidence.",
+      "min_target_n": 2,
+      "small_cell_count": 2
+    },
+    {
+      "code": "FIELD_OVERSAMPLE_ADDED",
+      "severity": "notice",
+      "message": "This plan keeps the population quotas unchanged and adds separate field targets for subgroup analysis. Because those groups are intentionally oversampled, population-level estimates may need weighting or calibration.",
+      "field_target_count": 1
+    }
+  ],
+  "provenance": {
+    "population_dataset_id": "us_official_adult_benchmarks_v2",
+    "reference_date": "2024",
+    "sources": [
+      {
+        "id": "acs2024_b01001",
+        "agency": "U.S. Census Bureau",
+        "dataset": "2024 American Community Survey 1-Year Estimates",
+        "table": "B01001 - Sex by Age",
+        "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/1YRData/acsdt1y2024-b01001.dat"
+      },
+      {
+        "id": "acs2024_s1501",
+        "agency": "U.S. Census Bureau",
+        "dataset": "2024 American Community Survey 1-Year Estimates",
+        "table": "S1501 - Educational Attainment",
+        "url": "https://data.census.gov/table/ACSST1Y2024.S1501"
+      },
+      {
+        "id": "acs2024_race_age",
+        "agency": "U.S. Census Bureau",
+        "dataset": "2024 American Community Survey 1-Year Estimates",
+        "table": "B01001A-G - Sex by Age by race alone",
+        "url": "https://api.census.gov/data/2024/acs/acs1/groups.html"
+      },
+      {
+        "id": "acs2024_hispanic_age",
+        "agency": "U.S. Census Bureau",
+        "dataset": "2024 American Community Survey 1-Year Estimates",
+        "table": "B01001I - Sex by Age (Hispanic or Latino)",
+        "url": "https://api.census.gov/data/2024/acs/acs1/groups/B01001I.html"
+      }
+    ],
+    "generated_at": "2026-11-09T22:57:53.401Z"
+  },
+  "validation": {
+    "real_or_planned_study": null,
+    "next_step": null,
+    "allowed_next_steps": [
+      "run_study",
+      "share_with_collaborators",
+      "proposal_or_preregistration",
+      "just_exploring"
+    ]
+  },
+  "design_revision": {
+    "id": "dr_000002",
+    "number": 2,
+    "created_at": "2000-01-01T00:00:00.000Z"
+  }
+}

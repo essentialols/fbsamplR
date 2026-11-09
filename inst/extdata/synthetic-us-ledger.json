@@ -1,0 +1,1231 @@
+{
+  "ledger_version": "0.1",
+  "project_id": "sp_example_us_adults_1000",
+  "ledger_revision": 24,
+  "updated_at": "2000-01-01T00:00:00.000Z",
+  "entries": [
+    {
+      "entry_id": "slu_synthetic0001",
+      "status": "accepted",
+      "attributes": {
+        "age": {
+          "state": "observed",
+          "value": "35-44"
+        },
+        "sex": {
+          "state": "observed",
+          "value": "Female"
+        },
+        "education": {
+          "state": "observed",
+          "value": "Less than high school"
+        },
+        "region": {
+          "state": "observed",
+          "value": "Midwest"
+        },
+        "race": {
+          "state": "observed",
+          "value": "Two or more races"
+        },
+        "ethnicity": {
+          "state": "observed",
+          "value": "Not Hispanic or Latino"
+        }
+      },
+      "source_refs": [
+        {
+          "source": "synthetic",
+          "kind": "row_id",
+          "id": "1"
+        }
+      ],
+      "status_history": [
+        {
+          "at": "2000-01-01T00:00:00.000Z",
+          "from": null,
+          "to": "accepted",
+          "actor": {
+            "type": "researcher",
+            "id": "synthetic"
+          },
+          "reason_code": "synthetic_example"
+        }
+      ],
+      "created_at": "2000-01-01T00:00:00.000Z",
+      "updated_at": "2000-01-01T00:00:00.000Z"
+    },
+    {
+      "entry_id": "slu_synthetic0002",
+      "status": "accepted",
+      "attributes": {
+        "age": {
+          "state": "observed",
+          "value": "55-64"
+        },
+        "sex": {
+          "state": "observed",
+          "value": "Male"
+        },
+        "education": {
+          "state": "observed",
+          "value": "Less than high school"
+        },
+        "region": {
+          "state": "observed",
+          "value": "South"
+        },
+        "race": {
+          "state": "observed",
+          "value": "Some other race alone"
+        },
+        "ethnicity": {
+          "state": "observed",
+          "value": "Hispanic or Latino"
+        }
+      },
+      "source_refs": [
+        {
+          "source": "synthetic",
+          "kind": "row_id",
+          "id": "2"
+        }
+      ],
+      "status_history": [
+        {
+          "at": "2000-01-01T00:00:00.000Z",
+          "from": null,
+          "to": "accepted",
+          "actor": {
+            "type": "researcher",
+            "id": "synthetic"
+          },
+          "reason_code": "synthetic_example"
+        }
+      ],
+      "created_at": "2000-01-01T00:00:00.000Z",
+      "updated_at": "2000-01-01T00:00:00.000Z"
+    },
+    {
+      "entry_id": "slu_synthetic0003",
+      "status": "accepted",
+      "attributes": {
+        "age": {
+          "state": "observed",
+          "value": "18-24"
+        },
+        "sex": {
+          "state": "observed",
+          "value": "Female"
+        },
+        "education": {
+          "state": "observed",
+          "value": "Less than high school"
+        },
+        "region": {
+          "state": "observed",
+          "value": "West"
+        },
+        "race": {
+          "state": "observed",
+          "value": "Native Hawaiian and Other Pacific Islander alone"
+        },
+        "ethnicity": {
+          "state": "observed",
+          "value": "Not Hispanic or Latino"
+        }
+      },
+      "source_refs": [
+        {
+          "source": "synthetic",
+          "kind": "row_id",
+          "id": "3"
+        }
+      ],
+      "status_history": [
+        {
+          "at": "2000-01-01T00:00:00.000Z",
+          "from": null,
+          "to": "accepted",
+          "actor": {
+            "type": "researcher",
+            "id": "synthetic"
+          },
+          "reason_code": "synthetic_example"
+        }
+      ],
+      "created_at": "2000-01-01T00:00:00.000Z",
+      "updated_at": "2000-01-01T00:00:00.000Z"
+    },
+    {
+      "entry_id": "slu_synthetic0004",
+      "status": "accepted",
+      "attributes": {
+        "age": {
+          "state": "observed",
+          "value": "35-44"
+        },
+        "sex": {
+          "state": "observed",
+          "value": "Male"
+        },
+        "education": {
+          "state": "observed",
+          "value": "Less than high school"
+        },
+        "region": {
+          "state": "observed",
+          "value": "Northeast"
+        },
+        "race": {
+          "state": "observed",
+          "value": "Asian alone"
+        },
+        "ethnicity": {
+          "state": "observed",
+          "value": "Hispanic or Latino"
+        }
+      },
+      "source_refs": [
+        {
+          "source": "synthetic",
+          "kind": "row_id",
+          "id": "4"
+        }
+      ],
+      "status_history": [
+        {
+          "at": "2000-01-01T00:00:00.000Z",
+          "from": null,
+          "to": "accepted",
+          "actor": {
+            "type": "researcher",
+            "id": "synthetic"
+          },
+          "reason_code": "synthetic_example"
+        }
+      ],
+      "created_at": "2000-01-01T00:00:00.000Z",
+      "updated_at": "2000-01-01T00:00:00.000Z"
+    },
+    {
+      "entry_id": "slu_synthetic0005",
+      "status": "accepted",
+      "attributes": {
+        "age": {
+          "state": "observed",
+          "value": "55-64"
+        },
+        "sex": {
+          "state": "observed",
+          "value": "Female"
+        },
+        "education": {
+          "state": "observed",
+          "value": "Less than high school"
+        },
+        "region": {
+          "state": "observed",
+          "value": "Midwest"
+        },
+        "race": {
+          "state": "observed",
+          "value": "American Indian and Alaska Native alone"
+        },
+        "ethnicity": {
+          "state": "missing"
+        }
+      },
+      "source_refs": [
+        {
+          "source": "synthetic",
+          "kind": "row_id",
+          "id": "5"
+        }
+      ],
+      "status_history": [
+        {
+          "at": "2000-01-01T00:00:00.000Z",
+          "from": null,
+          "to": "accepted",
+          "actor": {
+            "type": "researcher",
+            "id": "synthetic"
+          },
+          "reason_code": "synthetic_example"
+        }
+      ],
+      "created_at": "2000-01-01T00:00:00.000Z",
+      "updated_at": "2000-01-01T00:00:00.000Z"
+    },
+    {
+      "entry_id": "slu_synthetic0006",
+      "status": "accepted",
+      "attributes": {
+        "age": {
+          "state": "observed",
+          "value": "18-24"
+        },
+        "sex": {
+          "state": "observed",
+          "value": "Male"
+        },
+        "education": {
+          "state": "observed",
+          "value": "Less than high school"
+        },
+        "region": {
+          "state": "observed",
+          "value": "South"
+        },
+        "race": {
+          "state": "observed",
+          "value": "Black or African American alone"
+        },
+        "ethnicity": {
+          "state": "observed",
+          "value": "Hispanic or Latino"
+        }
+      },
+      "source_refs": [
+        {
+          "source": "synthetic",
+          "kind": "row_id",
+          "id": "6"
+        }
+      ],
+      "status_history": [
+        {
+          "at": "2000-01-01T00:00:00.000Z",
+          "from": null,
+          "to": "accepted",
+          "actor": {
+            "type": "researcher",
+            "id": "synthetic"
+          },
+          "reason_code": "synthetic_example"
+        }
+      ],
+      "created_at": "2000-01-01T00:00:00.000Z",
+      "updated_at": "2000-01-01T00:00:00.000Z"
+    },
+    {
+      "entry_id": "slu_synthetic0007",
+      "status": "accepted",
+      "attributes": {
+        "age": {
+          "state": "observed",
+          "value": "35-44"
+        },
+        "sex": {
+          "state": "observed",
+          "value": "Female"
+        },
+        "education": {
+          "state": "observed",
+          "value": "Less than high school"
+        },
+        "region": {
+          "state": "observed",
+          "value": "West"
+        },
+        "race": {
+          "state": "observed",
+          "value": "Unlisted category"
+        },
+        "ethnicity": {
+          "state": "observed",
+          "value": "Not Hispanic or Latino"
+        }
+      },
+      "source_refs": [
+        {
+          "source": "synthetic",
+          "kind": "row_id",
+          "id": "7"
+        }
+      ],
+      "status_history": [
+        {
+          "at": "2000-01-01T00:00:00.000Z",
+          "from": null,
+          "to": "accepted",
+          "actor": {
+            "type": "researcher",
+            "id": "synthetic"
+          },
+          "reason_code": "synthetic_example"
+        }
+      ],
+      "created_at": "2000-01-01T00:00:00.000Z",
+      "updated_at": "2000-01-01T00:00:00.000Z"
+    },
+    {
+      "entry_id": "slu_synthetic0008",
+      "status": "provisional",
+      "attributes": {
+        "age": {
+          "state": "observed",
+          "value": "55-64"
+        },
+        "sex": {
+          "state": "observed",
+          "value": "Male"
+        },
+        "education": {
+          "state": "observed",
+          "value": "Less than high school"
+        },
+        "region": {
+          "state": "observed",
+          "value": "Northeast"
+        },
+        "race": {
+          "state": "observed",
+          "value": "Two or more races"
+        },
+        "ethnicity": {
+          "state": "observed",
+          "value": "Hispanic or Latino"
+        }
+      },
+      "source_refs": [
+        {
+          "source": "synthetic",
+          "kind": "row_id",
+          "id": "8"
+        }
+      ],
+      "status_history": [
+        {
+          "at": "2000-01-01T00:00:00.000Z",
+          "from": null,
+          "to": "provisional",
+          "actor": {
+            "type": "researcher",
+            "id": "synthetic"
+          },
+          "reason_code": "synthetic_example"
+        }
+      ],
+      "created_at": "2000-01-01T00:00:00.000Z",
+      "updated_at": "2000-01-01T00:00:00.000Z"
+    },
+    {
+      "entry_id": "slu_synthetic0009",
+      "status": "accepted",
+      "attributes": {
+        "age": {
+          "state": "observed",
+          "value": "18-24"
+        },
+        "sex": {
+          "state": "observed",
+          "value": "Female"
+        },
+        "education": {
+          "state": "observed",
+          "value": "Less than high school"
+        },
+        "region": {
+          "state": "observed",
+          "value": "Midwest"
+        },
+        "race": {
+          "state": "observed",
+          "value": "Some other race alone"
+        },
+        "ethnicity": {
+          "state": "observed",
+          "value": "Not Hispanic or Latino"
+        }
+      },
+      "source_refs": [
+        {
+          "source": "synthetic",
+          "kind": "row_id",
+          "id": "9"
+        }
+      ],
+      "status_history": [
+        {
+          "at": "2000-01-01T00:00:00.000Z",
+          "from": null,
+          "to": "accepted",
+          "actor": {
+            "type": "researcher",
+            "id": "synthetic"
+          },
+          "reason_code": "synthetic_example"
+        }
+      ],
+      "created_at": "2000-01-01T00:00:00.000Z",
+      "updated_at": "2000-01-01T00:00:00.000Z"
+    },
+    {
+      "entry_id": "slu_synthetic0010",
+      "status": "accepted",
+      "attributes": {
+        "age": {
+          "state": "observed",
+          "value": "35-44"
+        },
+        "sex": {
+          "state": "observed",
+          "value": "Male"
+        },
+        "education": {
+          "state": "observed",
+          "value": "Less than high school"
+        },
+        "region": {
+          "state": "observed",
+          "value": "South"
+        },
+        "race": {
+          "state": "observed",
+          "value": "Native Hawaiian and Other Pacific Islander alone"
+        },
+        "ethnicity": {
+          "state": "observed",
+          "value": "Hispanic or Latino"
+        }
+      },
+      "source_refs": [
+        {
+          "source": "synthetic",
+          "kind": "row_id",
+          "id": "10"
+        }
+      ],
+      "status_history": [
+        {
+          "at": "2000-01-01T00:00:00.000Z",
+          "from": null,
+          "to": "accepted",
+          "actor": {
+            "type": "researcher",
+            "id": "synthetic"
+          },
+          "reason_code": "synthetic_example"
+        }
+      ],
+      "created_at": "2000-01-01T00:00:00.000Z",
+      "updated_at": "2000-01-01T00:00:00.000Z"
+    },
+    {
+      "entry_id": "slu_synthetic0011",
+      "status": "accepted",
+      "attributes": {
+        "age": {
+          "state": "observed",
+          "value": "55-64"
+        },
+        "sex": {
+          "state": "observed",
+          "value": "Female"
+        },
+        "education": {
+          "state": "observed",
+          "value": "Less than high school"
+        },
+        "region": {
+          "state": "observed",
+          "value": "West"
+        },
+        "race": {
+          "state": "observed",
+          "value": "Asian alone"
+        },
+        "ethnicity": {
+          "state": "observed",
+          "value": "Not Hispanic or Latino"
+        }
+      },
+      "source_refs": [
+        {
+          "source": "synthetic",
+          "kind": "row_id",
+          "id": "11"
+        }
+      ],
+      "status_history": [
+        {
+          "at": "2000-01-01T00:00:00.000Z",
+          "from": null,
+          "to": "accepted",
+          "actor": {
+            "type": "researcher",
+            "id": "synthetic"
+          },
+          "reason_code": "synthetic_example"
+        }
+      ],
+      "created_at": "2000-01-01T00:00:00.000Z",
+      "updated_at": "2000-01-01T00:00:00.000Z"
+    },
+    {
+      "entry_id": "slu_synthetic0012",
+      "status": "rejected",
+      "attributes": {
+        "age": {
+          "state": "observed",
+          "value": "18-24"
+        },
+        "sex": {
+          "state": "observed",
+          "value": "Male"
+        },
+        "education": {
+          "state": "observed",
+          "value": "Less than high school"
+        },
+        "region": {
+          "state": "observed",
+          "value": "Northeast"
+        },
+        "race": {
+          "state": "observed",
+          "value": "American Indian and Alaska Native alone"
+        },
+        "ethnicity": {
+          "state": "observed",
+          "value": "Hispanic or Latino"
+        }
+      },
+      "source_refs": [
+        {
+          "source": "synthetic",
+          "kind": "row_id",
+          "id": "12"
+        }
+      ],
+      "status_history": [
+        {
+          "at": "2000-01-01T00:00:00.000Z",
+          "from": null,
+          "to": "rejected",
+          "actor": {
+            "type": "researcher",
+            "id": "synthetic"
+          },
+          "reason_code": "synthetic_example"
+        }
+      ],
+      "created_at": "2000-01-01T00:00:00.000Z",
+      "updated_at": "2000-01-01T00:00:00.000Z"
+    },
+    {
+      "entry_id": "slu_synthetic0013",
+      "status": "accepted",
+      "attributes": {
+        "age": {
+          "state": "observed",
+          "value": "35-44"
+        },
+        "sex": {
+          "state": "observed",
+          "value": "Female"
+        },
+        "education": {
+          "state": "observed",
+          "value": "Less than high school"
+        },
+        "region": {
+          "state": "observed",
+          "value": "Midwest"
+        },
+        "race": {
+          "state": "observed",
+          "value": "Black or African American alone"
+        },
+        "ethnicity": {
+          "state": "observed",
+          "value": "Not Hispanic or Latino"
+        }
+      },
+      "source_refs": [
+        {
+          "source": "synthetic",
+          "kind": "row_id",
+          "id": "13"
+        }
+      ],
+      "status_history": [
+        {
+          "at": "2000-01-01T00:00:00.000Z",
+          "from": null,
+          "to": "accepted",
+          "actor": {
+            "type": "researcher",
+            "id": "synthetic"
+          },
+          "reason_code": "synthetic_example"
+        }
+      ],
+      "created_at": "2000-01-01T00:00:00.000Z",
+      "updated_at": "2000-01-01T00:00:00.000Z"
+    },
+    {
+      "entry_id": "slu_synthetic0014",
+      "status": "accepted",
+      "attributes": {
+        "age": {
+          "state": "observed",
+          "value": "55-64"
+        },
+        "sex": {
+          "state": "observed",
+          "value": "Male"
+        },
+        "education": {
+          "state": "observed",
+          "value": "Less than high school"
+        },
+        "region": {
+          "state": "observed",
+          "value": "South"
+        },
+        "race": {
+          "state": "observed",
+          "value": "White alone"
+        },
+        "ethnicity": {
+          "state": "observed",
+          "value": "Hispanic or Latino"
+        }
+      },
+      "source_refs": [
+        {
+          "source": "synthetic",
+          "kind": "row_id",
+          "id": "14"
+        }
+      ],
+      "status_history": [
+        {
+          "at": "2000-01-01T00:00:00.000Z",
+          "from": null,
+          "to": "accepted",
+          "actor": {
+            "type": "researcher",
+            "id": "synthetic"
+          },
+          "reason_code": "synthetic_example"
+        }
+      ],
+      "created_at": "2000-01-01T00:00:00.000Z",
+      "updated_at": "2000-01-01T00:00:00.000Z"
+    },
+    {
+      "entry_id": "slu_synthetic0015",
+      "status": "accepted",
+      "attributes": {
+        "age": {
+          "state": "observed",
+          "value": "18-24"
+        },
+        "sex": {
+          "state": "observed",
+          "value": "Female"
+        },
+        "education": {
+          "state": "observed",
+          "value": "Less than high school"
+        },
+        "region": {
+          "state": "observed",
+          "value": "West"
+        },
+        "race": {
+          "state": "observed",
+          "value": "Two or more races"
+        },
+        "ethnicity": {
+          "state": "observed",
+          "value": "Not Hispanic or Latino"
+        }
+      },
+      "source_refs": [
+        {
+          "source": "synthetic",
+          "kind": "row_id",
+          "id": "15"
+        }
+      ],
+      "status_history": [
+        {
+          "at": "2000-01-01T00:00:00.000Z",
+          "from": null,
+          "to": "accepted",
+          "actor": {
+            "type": "researcher",
+            "id": "synthetic"
+          },
+          "reason_code": "synthetic_example"
+        }
+      ],
+      "created_at": "2000-01-01T00:00:00.000Z",
+      "updated_at": "2000-01-01T00:00:00.000Z"
+    },
+    {
+      "entry_id": "slu_synthetic0016",
+      "status": "provisional",
+      "attributes": {
+        "age": {
+          "state": "observed",
+          "value": "35-44"
+        },
+        "sex": {
+          "state": "observed",
+          "value": "Male"
+        },
+        "education": {
+          "state": "observed",
+          "value": "Less than high school"
+        },
+        "region": {
+          "state": "observed",
+          "value": "Northeast"
+        },
+        "race": {
+          "state": "observed",
+          "value": "Some other race alone"
+        },
+        "ethnicity": {
+          "state": "observed",
+          "value": "Hispanic or Latino"
+        }
+      },
+      "source_refs": [
+        {
+          "source": "synthetic",
+          "kind": "row_id",
+          "id": "16"
+        }
+      ],
+      "status_history": [
+        {
+          "at": "2000-01-01T00:00:00.000Z",
+          "from": null,
+          "to": "provisional",
+          "actor": {
+            "type": "researcher",
+            "id": "synthetic"
+          },
+          "reason_code": "synthetic_example"
+        }
+      ],
+      "created_at": "2000-01-01T00:00:00.000Z",
+      "updated_at": "2000-01-01T00:00:00.000Z"
+    },
+    {
+      "entry_id": "slu_synthetic0017",
+      "status": "accepted",
+      "attributes": {
+        "age": {
+          "state": "observed",
+          "value": "55-64"
+        },
+        "sex": {
+          "state": "observed",
+          "value": "Female"
+        },
+        "education": {
+          "state": "observed",
+          "value": "Less than high school"
+        },
+        "region": {
+          "state": "observed",
+          "value": "Midwest"
+        },
+        "race": {
+          "state": "observed",
+          "value": "Native Hawaiian and Other Pacific Islander alone"
+        },
+        "ethnicity": {
+          "state": "observed",
+          "value": "Not Hispanic or Latino"
+        }
+      },
+      "source_refs": [
+        {
+          "source": "synthetic",
+          "kind": "row_id",
+          "id": "17"
+        }
+      ],
+      "status_history": [
+        {
+          "at": "2000-01-01T00:00:00.000Z",
+          "from": null,
+          "to": "accepted",
+          "actor": {
+            "type": "researcher",
+            "id": "synthetic"
+          },
+          "reason_code": "synthetic_example"
+        }
+      ],
+      "created_at": "2000-01-01T00:00:00.000Z",
+      "updated_at": "2000-01-01T00:00:00.000Z"
+    },
+    {
+      "entry_id": "slu_synthetic0018",
+      "status": "accepted",
+      "attributes": {
+        "age": {
+          "state": "observed",
+          "value": "18-24"
+        },
+        "sex": {
+          "state": "observed",
+          "value": "Male"
+        },
+        "education": {
+          "state": "observed",
+          "value": "Less than high school"
+        },
+        "region": {
+          "state": "observed",
+          "value": "South"
+        },
+        "race": {
+          "state": "observed",
+          "value": "Asian alone"
+        },
+        "ethnicity": {
+          "state": "observed",
+          "value": "Hispanic or Latino"
+        }
+      },
+      "source_refs": [
+        {
+          "source": "synthetic",
+          "kind": "row_id",
+          "id": "18"
+        }
+      ],
+      "status_history": [
+        {
+          "at": "2000-01-01T00:00:00.000Z",
+          "from": null,
+          "to": "accepted",
+          "actor": {
+            "type": "researcher",
+            "id": "synthetic"
+          },
+          "reason_code": "synthetic_example"
+        }
+      ],
+      "created_at": "2000-01-01T00:00:00.000Z",
+      "updated_at": "2000-01-01T00:00:00.000Z"
+    },
+    {
+      "entry_id": "slu_synthetic0019",
+      "status": "accepted",
+      "attributes": {
+        "age": {
+          "state": "observed",
+          "value": "35-44"
+        },
+        "sex": {
+          "state": "observed",
+          "value": "Female"
+        },
+        "education": {
+          "state": "observed",
+          "value": "Less than high school"
+        },
+        "region": {
+          "state": "observed",
+          "value": "West"
+        },
+        "race": {
+          "state": "observed",
+          "value": "American Indian and Alaska Native alone"
+        },
+        "ethnicity": {
+          "state": "observed",
+          "value": "Not Hispanic or Latino"
+        }
+      },
+      "source_refs": [
+        {
+          "source": "synthetic",
+          "kind": "row_id",
+          "id": "19"
+        }
+      ],
+      "status_history": [
+        {
+          "at": "2000-01-01T00:00:00.000Z",
+          "from": null,
+          "to": "accepted",
+          "actor": {
+            "type": "researcher",
+            "id": "synthetic"
+          },
+          "reason_code": "synthetic_example"
+        }
+      ],
+      "created_at": "2000-01-01T00:00:00.000Z",
+      "updated_at": "2000-01-01T00:00:00.000Z"
+    },
+    {
+      "entry_id": "slu_synthetic0020",
+      "status": "accepted",
+      "attributes": {
+        "age": {
+          "state": "observed",
+          "value": "55-64"
+        },
+        "sex": {
+          "state": "observed",
+          "value": "Male"
+        },
+        "education": {
+          "state": "observed",
+          "value": "Less than high school"
+        },
+        "region": {
+          "state": "observed",
+          "value": "Northeast"
+        },
+        "race": {
+          "state": "observed",
+          "value": "Black or African American alone"
+        },
+        "ethnicity": {
+          "state": "observed",
+          "value": "Hispanic or Latino"
+        }
+      },
+      "source_refs": [
+        {
+          "source": "synthetic",
+          "kind": "row_id",
+          "id": "20"
+        }
+      ],
+      "status_history": [
+        {
+          "at": "2000-01-01T00:00:00.000Z",
+          "from": null,
+          "to": "accepted",
+          "actor": {
+            "type": "researcher",
+            "id": "synthetic"
+          },
+          "reason_code": "synthetic_example"
+        }
+      ],
+      "created_at": "2000-01-01T00:00:00.000Z",
+      "updated_at": "2000-01-01T00:00:00.000Z"
+    },
+    {
+      "entry_id": "slu_synthetic0021",
+      "status": "accepted",
+      "attributes": {
+        "age": {
+          "state": "observed",
+          "value": "18-24"
+        },
+        "sex": {
+          "state": "observed",
+          "value": "Female"
+        },
+        "education": {
+          "state": "observed",
+          "value": "Less than high school"
+        },
+        "region": {
+          "state": "observed",
+          "value": "Midwest"
+        },
+        "race": {
+          "state": "observed",
+          "value": "White alone"
+        },
+        "ethnicity": {
+          "state": "observed",
+          "value": "Not Hispanic or Latino"
+        }
+      },
+      "source_refs": [
+        {
+          "source": "synthetic",
+          "kind": "row_id",
+          "id": "21"
+        }
+      ],
+      "status_history": [
+        {
+          "at": "2000-01-01T00:00:00.000Z",
+          "from": null,
+          "to": "accepted",
+          "actor": {
+            "type": "researcher",
+            "id": "synthetic"
+          },
+          "reason_code": "synthetic_example"
+        }
+      ],
+      "created_at": "2000-01-01T00:00:00.000Z",
+      "updated_at": "2000-01-01T00:00:00.000Z"
+    },
+    {
+      "entry_id": "slu_synthetic0022",
+      "status": "accepted",
+      "attributes": {
+        "age": {
+          "state": "observed",
+          "value": "35-44"
+        },
+        "sex": {
+          "state": "observed",
+          "value": "Male"
+        },
+        "education": {
+          "state": "observed",
+          "value": "Less than high school"
+        },
+        "region": {
+          "state": "observed",
+          "value": "South"
+        },
+        "race": {
+          "state": "observed",
+          "value": "Two or more races"
+        },
+        "ethnicity": {
+          "state": "observed",
+          "value": "Hispanic or Latino"
+        }
+      },
+      "source_refs": [
+        {
+          "source": "synthetic",
+          "kind": "row_id",
+          "id": "22"
+        }
+      ],
+      "status_history": [
+        {
+          "at": "2000-01-01T00:00:00.000Z",
+          "from": null,
+          "to": "accepted",
+          "actor": {
+            "type": "researcher",
+            "id": "synthetic"
+          },
+          "reason_code": "synthetic_example"
+        }
+      ],
+      "created_at": "2000-01-01T00:00:00.000Z",
+      "updated_at": "2000-01-01T00:00:00.000Z"
+    },
+    {
+      "entry_id": "slu_synthetic0023",
+      "status": "accepted",
+      "attributes": {
+        "age": {
+          "state": "observed",
+          "value": "55-64"
+        },
+        "sex": {
+          "state": "observed",
+          "value": "Female"
+        },
+        "education": {
+          "state": "observed",
+          "value": "Less than high school"
+        },
+        "region": {
+          "state": "observed",
+          "value": "West"
+        },
+        "race": {
+          "state": "observed",
+          "value": "Some other race alone"
+        },
+        "ethnicity": {
+          "state": "observed",
+          "value": "Not Hispanic or Latino"
+        }
+      },
+      "source_refs": [
+        {
+          "source": "synthetic",
+          "kind": "row_id",
+          "id": "23"
+        }
+      ],
+      "status_history": [
+        {
+          "at": "2000-01-01T00:00:00.000Z",
+          "from": null,
+          "to": "accepted",
+          "actor": {
+            "type": "researcher",
+            "id": "synthetic"
+          },
+          "reason_code": "synthetic_example"
+        }
+      ],
+      "created_at": "2000-01-01T00:00:00.000Z",
+      "updated_at": "2000-01-01T00:00:00.000Z"
+    },
+    {
+      "entry_id": "slu_synthetic0024",
+      "status": "rejected",
+      "attributes": {
+        "age": {
+          "state": "observed",
+          "value": "18-24"
+        },
+        "sex": {
+          "state": "observed",
+          "value": "Male"
+        },
+        "education": {
+          "state": "observed",
+          "value": "Less than high school"
+        },
+        "region": {
+          "state": "observed",
+          "value": "Northeast"
+        },
+        "race": {
+          "state": "observed",
+          "value": "Native Hawaiian and Other Pacific Islander alone"
+        },
+        "ethnicity": {
+          "state": "observed",
+          "value": "Hispanic or Latino"
+        }
+      },
+      "source_refs": [
+        {
+          "source": "synthetic",
+          "kind": "row_id",
+          "id": "24"
+        }
+      ],
+      "status_history": [
+        {
+          "at": "2000-01-01T00:00:00.000Z",
+          "from": null,
+          "to": "rejected",
+          "actor": {
+            "type": "researcher",
+            "id": "synthetic"
+          },
+          "reason_code": "synthetic_example"
+        }
+      ],
+      "created_at": "2000-01-01T00:00:00.000Z",
+      "updated_at": "2000-01-01T00:00:00.000Z"
+    }
+  ]
+}
