@@ -29,6 +29,42 @@ The Facebook wrappers call Marketing API **v12.0** endpoints (hard-coded in `R/f
 devtools::install_github("essentialols/fbsamplR")
 ```
 
+## Plan your sample in ChatGPT
+
+The Sampling Planner is a separate ChatGPT connector that turns a request such as "1,000 US adults" into a sourced `RecruitmentDesign` (quota targets for age, sex, education, region, race and ethnicity from official benchmarks, with warnings about small cells and mixed reference dates). fbsamplR reads that design and audits your achieved sample against it.
+
+1. **Plan** in ChatGPT with the Sampling Planner connector: ask for the sample you need. It saves the plan and gives you a read-only share link.
+2. **Export** the plan as JSON from that share page (the link ends in `/export.json`).
+3. **Import** it in R with `import_design()`, from the downloaded file or straight from the URL.
+4. **Field** your survey with whatever provider you use (the Facebook/Qualtrics helpers below are optional).
+5. **Audit** with `audit_sample()` to see which quota cells are short, met or over, with unknowns kept separate from zeros.
+
+The package ships a real planner export for "1,000 US adults" and a small synthetic ledger (24 invented respondents, no real data), so you can run the whole loop offline:
+
+```r
+library(fbsamplR)
+
+plan_file   <- system.file("extdata", "sampling-planner-us-adults-1000.json", package = "fbsamplR")
+ledger_file <- system.file("extdata", "synthetic-us-ledger.json", package = "fbsamplR")
+
+design <- import_design(plan_file)        # or import_design("https://.../export.json")
+design
+head(design_quota_table(design))
+
+ledger <- import_sample_ledger(ledger_file)
+audit  <- audit_sample(design, ledger)    # only explicitly accepted respondents count
+audit
+audit$audit_table
+audit$unknown_membership_by_variable
+audit$unmatched_counts
+```
+
+If you already have accepted counts per quota cell (for example from a Qualtrics export), skip the ledger and pass a data frame with columns `variable`, `category` and `achieved_n` to `audit_sample()`.
+
+**Limitation, please read.** The Sampling Planner's respondent-level fieldwork ledger runs without sign-in today, and the planner cannot yet tie a study to a verified account. Until its authenticated (OAuth) release is in place, use the connector only to plan and share designs. Do not upload or enter respondent-level data (the ledger, row-level statuses or provider IDs) through it. Keep respondent data in R and audit it locally as shown above.
+
+**Setting up the connector.** The connector is not yet generally available, so no public endpoint is listed here. If you have been given access, add it in ChatGPT as an MCP connector using the URL you were given.
+
 ## Sampling Planner interoperability
 
 `fbsamplR` can import the shared `RecruitmentDesign v0.2` JSON produced by Sampling Planner. The import preserves sourced population targets separately from any deliberate field oversamples.
@@ -74,10 +110,10 @@ For already-aggregated accepted counts, pass columns `variable`, `category`, and
 
 ## SampleLedger interoperability (v0.1.4)
 
-Import the same respondent-level `SampleLedger v0.1` that the ChatGPT
-Sampling Planner stores; audit only explicitly accepted units while preserving
-unknown membership, unmatched observed categories, multi-value responses,
-source references, and transition history.
+Import a respondent-level `SampleLedger v0.1` (the format Sampling Planner uses) and
+audit only explicitly accepted units while preserving unknown membership, unmatched
+observed categories, multi-value responses, source references, and transition
+history. Keep respondent-level data local in R for now; see the limitation above.
 
 ```r
 library(fbsamplR)

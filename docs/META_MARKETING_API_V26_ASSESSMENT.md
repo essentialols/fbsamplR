@@ -84,7 +84,7 @@ Potential requirements to establish directly on official Meta developer pages be
 - current permissions and feature names versus historical labels;
 - available campaign objectives, optimization goals, billing fields, geographic/demographic/policy constraints and placement behavior.
 
-**Status for all of these: UNVERIFIED META CLAIM.** No amount of validating an OAuth/JWT token for ChatGPT substitutes for validating Meta's own account access. Candidate originals to consult: [Marketing API introduction](https://developers.facebook.com/docs/marketing-api/overview/), [permissions reference](https://developers.facebook.com/docs/permissions/reference/), [app features](https://developers.facebook.com/docs/features-reference/), and the individual campaign/ad-set endpoint references on `developers.facebook.com`.
+**Status for all of these: UNVERIFIED META CLAIM.** No amount of validating an OAuth/JWT token for a different service substitutes for validating Meta's own account access. Candidate originals to consult: [Marketing API introduction](https://developers.facebook.com/docs/marketing-api/overview/), [permissions reference](https://developers.facebook.com/docs/permissions/reference/), [app features](https://developers.facebook.com/docs/features-reference/), and the individual campaign/ad-set endpoint references on `developers.facebook.com`.
 
 ## 5. Recommended follow-up engineering sequence (PROPOSED; no code in this PR)
 

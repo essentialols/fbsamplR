@@ -1,0 +1,8 @@
+bibentry(
+  "Manual",
+  title = "fbsamplR: Facilitate Quota Sampling Using Qualtrics and Facebook Ads",
+  author = person("Ingmar", "Sturm", email = "me@ingmarsturm.com"),
+  year = "2026",
+  note = paste("R package version", meta$Version),
+  url = "https://github.com/essentialols/fbsamplR"
+)

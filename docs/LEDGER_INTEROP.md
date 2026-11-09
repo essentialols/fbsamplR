@@ -1,6 +1,6 @@
 # fbsamplR SampleLedger interoperability (v0.1.4)
 
-**Status:** implementation branch. Run R tests before merging or releasing.
+**Status:** shipped in v0.1.4.
 
 The goal is one researcher study in two runtimes. Sampling Planner owns the JSON SampleLedger v0.1 contract and revisioned, immutable audit history. fbsamplR imports the same respondent-level state, derives the same accepted counts and categories, and returns a normal fbsamplR audit.
 
@@ -55,7 +55,7 @@ Then compare results to the fixture and run `R CMD check` on the full package. D
 
 ## Known boundaries
 
-- The importer reads complete saved SampleLedger exports. It does not implement the ledger's create/upsert/transition persistence API or manage historical audits in R. Those remain in the Node/ChatGPT backend.
+- The importer reads complete saved SampleLedger exports. It does not implement the ledger's create/upsert/transition persistence API or manage historical audits in R. Those remain in the Sampling Planner backend.
 - Deliberately no new live Meta/Qualtrics calls or changes to ad set behavior.
 - A SampleLedger stores study-scoped opaque IDs, not cross-study identities; never attach names, emails, or credentials.
 - Shared contracts must be versioned before incompatible semantic changes.
