@@ -9,18 +9,21 @@ A data frame with columns:
 \describe{
 \item{state}{US state name}
 \item{sex}{Gender (\code{"male"} or \code{"female"})}
-\item{age_group}{Age range as a character string (e.g., \code{"18-24"})}
+\item{age_group}{Age range as a character string (e.g., \code{"0-4"}, \code{"85"})}
 \item{population}{Population count}
 }
 }
 \source{
-US Census Bureau, 2019 American Community Survey.
+US Census Bureau, Population Division, State Characteristics
+Population Estimates (SC-EST2019-AGESEX-CIV, civilian population by
+single year of age and sex, 1 July 2019), aggregated to 5-year age groups;
+see \code{data-raw/us_quota.R}.
 }
 \usage{
 us_quota
 }
 \description{
-Population counts by state, age group, and sex from the 2019 US Census.
+Population counts by state, age group, and sex from the US Census Bureau's 2019 population estimates.
 Used as a sampling quota for demographically representative surveys.
 }
 \keyword{datasets}

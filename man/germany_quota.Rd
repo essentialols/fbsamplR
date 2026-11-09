@@ -13,6 +13,11 @@ A data frame with columns:
 \item{value}{Population count in thousands}
 }
 }
+\source{
+The original source of this table is not recorded in the package
+repository. Treat it as illustrative and verify against official German
+statistics before relying on it.
+}
 \usage{
 germany_quota
 }

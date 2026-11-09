@@ -204,7 +204,7 @@ fb_conditionally_enable_disable_adset(comparison_row, access_token = "token")
 ### Included Datasets
 | Dataset | Description |
 |---|---|
-| `us_quota` | US population by state, age group, and sex (2019 Census) |
+| `us_quota` | US population by state, age group, and sex (2019 Census Bureau population estimates) |
 | `germany_quota` | Germany population by age group and sex (values in thousands) |
 
 The US table was prepared from US Census Bureau 2019 population estimates; see `data-raw/us_quota.R`. The source of the Germany table is not recorded in this repository.
