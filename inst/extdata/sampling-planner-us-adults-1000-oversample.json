@@ -411,7 +411,7 @@
         "url": "https://api.census.gov/data/2024/acs/acs1/groups/B01001I.html"
       }
     ],
-    "generated_at": "2026-11-09T22:57:53.401Z"
+    "generated_at": "2000-01-01T00:00:00.000Z"
   },
   "validation": {
     "real_or_planned_study": null,
